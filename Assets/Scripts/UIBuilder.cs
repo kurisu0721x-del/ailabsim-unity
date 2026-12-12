@@ -30,7 +30,7 @@ namespace AILabSim
                 if (_font == null)
                 {
                     // Unity 2022.3+ 内置字体；Android 上缺失的 CJK 字形由系统字体回退
-                    _font = Resources.Load<Font>("Fonts/NotoSansSC-subset");
+                    _font = Resources.Load<Font>("Fonts/NotoSansSC");
                     if (_font == null) _font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
                     if (_font == null) _font = Resources.GetBuiltinResource<Font>("Arial.ttf");
                 }
